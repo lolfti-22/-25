@@ -1,3 +1,3 @@
-# -25
+One s25 Launcher
 ???????
 https://disk.yandex.ru/d/73ktrPL6CoUSqQ
